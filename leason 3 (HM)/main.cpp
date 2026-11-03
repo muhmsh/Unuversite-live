@@ -2,15 +2,15 @@
 using namespace std;
 int main()
 {
-    int sum = 0;
-    float avg;
-    for (int i = 0; i <= 20; i++)
+    int y;
+    cout << "enter the nember ?" << endl;
+    cin >> y;
+    int fact = 1;
+    for (int i = 1; i <= y; i++)
     {
-        sum = sum + i;
-        avg = (float) sum / 20;
+        fact = fact * i;
     }
-    cout << "sum = " << sum << endl;
-    cout << "avg = " << avg << endl;
+    cout << "fact = " << fact << endl;
 
     return 0;
 }
