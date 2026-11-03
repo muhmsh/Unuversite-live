@@ -1,4 +1,4 @@
-#include <iostream>
+/*#include <iostream>
 using namespace std;
 
 enum days
@@ -50,5 +50,19 @@ int main()
     cout << "Invalid choice, try again." << endl;
   }
 
+  return 0;
+} */
+#include <iostream>
+using namespace std;
+int main()
+{
+  cout << "Hello : enter tow numpers" << endl ;
+  float one;
+  float two;
+  cin >> one;
+  cin >> two;
+  float sum = one + two;
+  cout << "the sum is :";
+  cout << one << "-" << two << "=" << sum;
   return 0;
 }
