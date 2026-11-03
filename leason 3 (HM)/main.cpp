@@ -2,11 +2,11 @@
 using namespace std;
 int main()
 {
-    int y;
+    long y;
     cout << "enter the nember ?" << endl;
     cin >> y;
-    int fact = 1;
-    for (int i = 1; i <= y; i++)
+    long long fact = 1;
+    for (long i = 1; i <= y; i++)
     {
         fact = fact * i;
     }
