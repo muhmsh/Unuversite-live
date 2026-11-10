@@ -2,11 +2,14 @@
 using namespace std;
 int main()
 {
-    int i = 5;
+    long y;
+    cout << "enter the nember ? ";
+    cin >> y;
+    long i = 1;
     do
     {
         cout << i << endl;
-        i--;
-    } while (i >= 1);
+        i++;
+    } while (i <= y);
     return 0;
 }
