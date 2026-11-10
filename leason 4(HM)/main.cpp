@@ -2,11 +2,11 @@
 using namespace std;
 int main()
 {
-    int i = 1;
-    do
+    int i = 5;
+    while (i >= 1)
     {
         cout << i << endl;
-        i++;
-    } while (i <= 5);
+        i--;
+    }
     return 0;
 }
