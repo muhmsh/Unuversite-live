@@ -2,14 +2,14 @@
 using namespace std;
 int main()
 {
-    long y;
-    cout << "enter the nember ? ";
-    cin >> y;
-    long i = 1;
-    do
+    int sum = 0;
+    float avg;
+    int i;
+    for (i = 1; i <= 5; ++i)
     {
-        cout << i << endl;
-        i++;
-    } while (i <= y);
+        sum = sum + i;
+    }
+    avg = sum / 5.0;
+    cout << avg;
     return 0;
 }
