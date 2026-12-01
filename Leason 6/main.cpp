@@ -2,17 +2,22 @@
 using namespace std;
 int main()
 {
-    int i;
-    int a[5];
-    for (i = 0; i < 5; i++)
+    int i, n, max = 0;
+    cout << "enter the size of array : " << endl;
+    cin >> n;
+    int a[n];
+    for (i = 0; i < n; i++)
     {
         cout << "a[" << i << "]= ";
         cin >> a[i];
     }
-    cout << "the value of array is : " << endl;
-    for (i = 0; i < 5; i++)
+    for (i = 0; i < n; i++)
     {
-        cout << "a[" << i << "]= " << a[i] << endl;
+        if (max < a[i])
+        {
+            max = a[i];
+        }
     }
+    cout << "the max number is : " << max;
     return 0;
 }
