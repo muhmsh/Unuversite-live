@@ -5,7 +5,8 @@ int main()
 {
     int a[3][3];
     int i, j;
-    // input for the 2D array
+    int b[2][3];
+    // input for the 2D a array
     for (i = 0; i < 3; i++)
     {
         for (j = 0; j < 3; j++)
@@ -14,13 +15,13 @@ int main()
             cin >> a[i][j];
         }
     }
-    // output for the 2D array
-    cout << "the 2D array is : " << endl;
-    for (i = 0; i < 3; i++)
+    cout << "the 2D b array is : " << endl;
+    for (i = 0; i < 2; i++)
     {
         for (j = 0; j < 3; j++)
         {
-            cout << a[i][j] << " ";
+            b[i][j] = a[i][j];
+            cout << b[i][j] << " ";
         }
         cout << endl;
     }
