@@ -20,8 +20,9 @@ int main()
     {
         for (j = 0; j < 3; j++)
         {
-            cout << "a[" << i << "][" << j << "]= " << a[i][j] << endl;
+            cout << a[i][j] << " ";
         }
+        cout << endl;
     }
 
     return 0;
